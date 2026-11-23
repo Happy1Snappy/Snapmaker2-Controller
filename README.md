@@ -1,8 +1,10 @@
-# Personal A350 Laser Firmware — experimental
+# Snapmaker A350 Laser Firmware LA03 — Air Assist
+
+LA03 is the current experimental firmware in this fork. Air Assist is supported on the 1.6 W, 10 W and 40 W heads. The 2 W IR head is supported for laser operation, with Air Assist disabled.
 
 **Known safety defect in LA01:** during native-Marlin inline streaming, the
 laser can remain on after Pause/Stop when motion ends. Do not use LA01 for
-laser jobs. Experimental LA03 on `laser-inline-stop` includes the LA02 output correction; see
+laser jobs. LA03 on `main` includes the LA02 output correction; see
 [analysis, verification and limits](docs/custom/INLINE-STOP-LA02.md). The owner
 reports successful LA03 tests with 1.6 W, 10 W, 40 W and 2 W IR, including
 Pause/Stop and the supported Air Assist functions. LA03 suspends/resumes Air Assist; see
